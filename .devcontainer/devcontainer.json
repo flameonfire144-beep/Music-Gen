@@ -1,0 +1,10 @@
+{
+  "name": "MusicGen AI",
+  "image": "mcr.microsoft.com/devcontainers/python:3.10",
+  "postCreateCommand": "pip install audiocraft",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}
